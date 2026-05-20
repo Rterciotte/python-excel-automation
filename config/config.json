@@ -1,0 +1,12 @@
+{
+  "input_folder": "data/raw",
+  "output_file": "output/consolidated_report.xlsx",
+  "sheet_name": "Sales_Data",
+  "dashboard_sheet": "Dashboard",
+  "top_products_limit": 5,
+  "theme": {
+    "header_color": "1F4E78",
+    "dashboard_color": "1F1F1F",
+    "alternate_row_color": "F8F9FA"
+  }
+}

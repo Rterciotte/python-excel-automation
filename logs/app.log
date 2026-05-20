@@ -1,0 +1,224 @@
+2026-05-19 23:54:52,990 - INFO - Starting automation process
+2026-05-19 23:54:52,992 - INFO - Found 0 Excel files
+2026-05-19 23:54:52,993 - ERROR - No objects to concatenate
+Traceback (most recent call last):
+  File "D:\dev\python-excel-automation\src\main.py", line 54, in main
+    df = process_files(input_folder, logger)
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\dev\python-excel-automation\src\services\processor_service.py", line 23, in process_files
+    combined = pd.concat(dataframes)
+               ^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Rogerio Terciotte\AppData\Local\Programs\Python\Python312\Lib\site-packages\pandas\core\reshape\concat.py", line 380, in concat
+    op = _Concatenator(
+         ^^^^^^^^^^^^^^
+  File "C:\Users\Rogerio Terciotte\AppData\Local\Programs\Python\Python312\Lib\site-packages\pandas\core\reshape\concat.py", line 443, in __init__
+    objs, keys = self._clean_keys_and_objs(objs, keys)
+                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Rogerio Terciotte\AppData\Local\Programs\Python\Python312\Lib\site-packages\pandas\core\reshape\concat.py", line 505, in _clean_keys_and_objs
+    raise ValueError("No objects to concatenate")
+ValueError: No objects to concatenate
+2026-05-20 00:22:49,582 - INFO - Starting automation process
+2026-05-20 00:22:49,584 - INFO - Found 0 Excel files
+2026-05-20 00:22:49,586 - WARNING - No Excel files found in: D:\dev\python-excel-automation\data\processed
+2026-05-20 00:22:49,587 - ERROR - No Excel files found in: D:\dev\python-excel-automation\data\processed
+Traceback (most recent call last):
+  File "D:\dev\python-excel-automation\src\main.py", line 54, in main
+    df = process_files(input_folder, logger)
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\dev\python-excel-automation\src\services\processor_service.py", line 41, in process_files
+    raise FileNotFoundError(
+FileNotFoundError: No Excel files found in: D:\dev\python-excel-automation\data\processed
+2026-05-20 00:24:46,247 - INFO - Starting automation process
+2026-05-20 00:24:46,247 - INFO - Found 3 Excel files
+2026-05-20 00:24:46,247 - INFO - Processing file: sales_raw_february.xlsx
+2026-05-20 00:24:46,317 - INFO - Processing file: sales_raw_january.xlsx
+2026-05-20 00:24:46,357 - INFO - Processing file: sales_raw_march.xlsx
+2026-05-20 00:24:46,387 - INFO - Combined dataframe created with 450 rows
+2026-05-20 00:24:47,158 - ERROR - 'MergedCell' object has no attribute 'column_letter'
+Traceback (most recent call last):
+  File "D:\dev\python-excel-automation\src\main.py", line 75, in main
+    format_excel(output_file)
+  File "D:\dev\python-excel-automation\src\services\formatting_service.py", line 74, in format_excel
+    column_cells[0].column_letter
+AttributeError: 'MergedCell' object has no attribute 'column_letter'
+2026-05-20 00:31:15,304 - INFO - Starting automation process
+2026-05-20 00:31:15,306 - INFO - Found 3 Excel files
+2026-05-20 00:31:15,310 - INFO - Processing file: sales_raw_february.xlsx
+2026-05-20 00:31:15,395 - INFO - Processing file: sales_raw_january.xlsx
+2026-05-20 00:31:15,471 - INFO - Processing file: sales_raw_march.xlsx
+2026-05-20 00:31:15,538 - INFO - Combined dataframe created with 450 rows
+2026-05-20 00:31:16,852 - INFO - Report generated successfully!
+2026-05-20 00:42:20,354 - INFO - Starting automation process
+2026-05-20 00:42:20,354 - INFO - Found 3 Excel files
+2026-05-20 00:42:20,354 - INFO - Processing file: sales_raw_february.xlsx
+2026-05-20 00:42:20,446 - INFO - Processing file: sales_raw_january.xlsx
+2026-05-20 00:42:20,488 - INFO - Processing file: sales_raw_march.xlsx
+2026-05-20 00:42:20,566 - INFO - Combined dataframe created with 450 rows
+2026-05-20 00:42:21,883 - INFO - Report generated successfully!
+2026-05-20 00:51:29,943 - INFO - Starting automation process
+2026-05-20 00:51:29,943 - INFO - Found 3 Excel files
+2026-05-20 00:51:29,943 - INFO - Processing file: sales_raw_february.xlsx
+2026-05-20 00:51:30,047 - INFO - Processing file: sales_raw_january.xlsx
+2026-05-20 00:51:30,081 - INFO - Processing file: sales_raw_march.xlsx
+2026-05-20 00:51:30,121 - INFO - Combined dataframe created with 450 rows
+2026-05-20 00:51:30,983 - INFO - Report generated successfully!
+2026-05-20 00:55:03,796 - INFO - Starting automation process
+2026-05-20 00:55:03,797 - INFO - Found 3 Excel files
+2026-05-20 00:55:03,798 - INFO - Processing file: sales_raw_february.xlsx
+2026-05-20 00:55:03,860 - INFO - Processing file: sales_raw_january.xlsx
+2026-05-20 00:55:03,935 - INFO - Processing file: sales_raw_march.xlsx
+2026-05-20 00:55:04,028 - INFO - Combined dataframe created with 450 rows
+2026-05-20 00:55:05,080 - INFO - Report generated successfully!
+2026-05-20 01:06:25,891 - INFO - Starting automation process
+2026-05-20 01:06:25,892 - INFO - Found 3 Excel files
+2026-05-20 01:06:25,892 - INFO - Processing file: sales_raw_february.xlsx
+2026-05-20 01:06:25,941 - INFO - Processing file: sales_raw_january.xlsx
+2026-05-20 01:06:25,984 - INFO - Processing file: sales_raw_march.xlsx
+2026-05-20 01:06:26,033 - INFO - Combined dataframe created with 450 rows
+2026-05-20 01:06:26,976 - INFO - Report generated successfully!
+2026-05-20 01:12:20,418 - INFO - Starting automation process
+2026-05-20 01:12:20,419 - INFO - Found 3 Excel files
+2026-05-20 01:12:20,420 - INFO - Processing file: sales_raw_february.xlsx
+2026-05-20 01:12:20,482 - INFO - Processing file: sales_raw_january.xlsx
+2026-05-20 01:12:20,547 - INFO - Processing file: sales_raw_march.xlsx
+2026-05-20 01:12:20,686 - INFO - Combined dataframe created with 450 rows
+2026-05-20 01:12:21,670 - INFO - Report generated successfully!
+2026-05-20 01:20:52,488 - INFO - Starting automation process
+2026-05-20 01:20:52,492 - INFO - Found 3 Excel files
+2026-05-20 01:20:52,493 - INFO - Processing file: sales_raw_february.xlsx
+2026-05-20 01:20:52,541 - INFO - Processing file: sales_raw_january.xlsx
+2026-05-20 01:20:52,588 - INFO - Processing file: sales_raw_march.xlsx
+2026-05-20 01:20:52,629 - INFO - Combined dataframe created with 450 rows
+2026-05-20 01:20:52,849 - ERROR - [ is not a valid column name
+Traceback (most recent call last):
+  File "C:\Users\Rogerio Terciotte\AppData\Local\Programs\Python\Python312\Lib\site-packages\openpyxl\utils\cell.py", line 121, in column_index_from_string
+    return _COL_STRING_CACHE[str_col.upper()]
+           ~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^
+KeyError: '['
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "D:\dev\python-excel-automation\src\main.py", line 73, in main
+    workbook.save(output_file)
+  File "C:\Users\Rogerio Terciotte\AppData\Local\Programs\Python\Python312\Lib\site-packages\openpyxl\workbook\workbook.py", line 386, in save
+    save_workbook(self, filename)
+  File "C:\Users\Rogerio Terciotte\AppData\Local\Programs\Python\Python312\Lib\site-packages\openpyxl\writer\excel.py", line 294, in save_workbook
+    writer.save()
+  File "C:\Users\Rogerio Terciotte\AppData\Local\Programs\Python\Python312\Lib\site-packages\openpyxl\writer\excel.py", line 275, in save
+    self.write_data()
+  File "C:\Users\Rogerio Terciotte\AppData\Local\Programs\Python\Python312\Lib\site-packages\openpyxl\writer\excel.py", line 77, in write_data
+    self._write_worksheets()
+  File "C:\Users\Rogerio Terciotte\AppData\Local\Programs\Python\Python312\Lib\site-packages\openpyxl\writer\excel.py", line 215, in _write_worksheets
+    self.write_worksheet(ws)
+  File "C:\Users\Rogerio Terciotte\AppData\Local\Programs\Python\Python312\Lib\site-packages\openpyxl\writer\excel.py", line 200, in write_worksheet
+    writer.write()
+  File "C:\Users\Rogerio Terciotte\AppData\Local\Programs\Python\Python312\Lib\site-packages\openpyxl\worksheet\_writer.py", line 358, in write
+    self.write_top()
+  File "C:\Users\Rogerio Terciotte\AppData\Local\Programs\Python\Python312\Lib\site-packages\openpyxl\worksheet\_writer.py", line 103, in write_top
+    self.write_cols()
+  File "C:\Users\Rogerio Terciotte\AppData\Local\Programs\Python\Python312\Lib\site-packages\openpyxl\worksheet\_writer.py", line 87, in write_cols
+    self.xf.send(cols.to_tree())
+                 ^^^^^^^^^^^^^^
+  File "C:\Users\Rogerio Terciotte\AppData\Local\Programs\Python\Python312\Lib\site-packages\openpyxl\worksheet\dimensions.py", line 233, in to_tree
+    for col in sorted(self.values(), key=sorter):
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Rogerio Terciotte\AppData\Local\Programs\Python\Python312\Lib\site-packages\openpyxl\worksheet\dimensions.py", line 227, in sorter
+    value.reindex()
+  File "C:\Users\Rogerio Terciotte\AppData\Local\Programs\Python\Python312\Lib\site-packages\openpyxl\worksheet\dimensions.py", line 176, in reindex
+    self.min = self.max = column_index_from_string(self.index)
+                          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Rogerio Terciotte\AppData\Local\Programs\Python\Python312\Lib\site-packages\openpyxl\utils\cell.py", line 123, in column_index_from_string
+    raise ValueError("{0} is not a valid column name".format(str_col))
+ValueError: [ is not a valid column name
+2026-05-20 01:24:37,447 - INFO - Starting automation process
+2026-05-20 01:24:37,448 - INFO - Found 3 Excel files
+2026-05-20 01:24:37,452 - INFO - Processing file: sales_raw_february.xlsx
+2026-05-20 01:24:37,518 - INFO - Processing file: sales_raw_january.xlsx
+2026-05-20 01:24:37,665 - INFO - Processing file: sales_raw_march.xlsx
+2026-05-20 01:24:37,733 - INFO - Combined dataframe created with 450 rows
+2026-05-20 01:24:39,177 - INFO - Report generated successfully!
+2026-05-20 14:03:49,539 - INFO - Starting automation process
+2026-05-20 14:03:49,540 - INFO - Found 3 Excel files
+2026-05-20 14:03:49,540 - INFO - Processing file: sales_raw_february.xlsx
+2026-05-20 14:03:49,678 - INFO - Processing file: sales_raw_january.xlsx
+2026-05-20 14:03:49,774 - INFO - Processing file: sales_raw_march.xlsx
+2026-05-20 14:03:49,880 - INFO - Combined dataframe created with 450 rows
+2026-05-20 14:03:51,419 - INFO - Report generated successfully!
+2026-05-20 14:12:57,402 - INFO - Starting automation process
+2026-05-20 14:12:57,402 - INFO - Found 3 Excel files
+2026-05-20 14:12:57,403 - INFO - Processing file: sales_raw_february.xlsx
+2026-05-20 14:12:57,470 - INFO - Processing file: sales_raw_january.xlsx
+2026-05-20 14:12:57,540 - INFO - Processing file: sales_raw_march.xlsx
+2026-05-20 14:12:57,603 - INFO - Combined dataframe created with 450 rows
+2026-05-20 14:12:58,373 - INFO - Report generated successfully!
+2026-05-20 14:19:19,083 - INFO - Starting automation process
+2026-05-20 14:19:19,084 - INFO - Found 3 Excel files
+2026-05-20 14:19:19,084 - INFO - Processing file: sales_raw_february.xlsx
+2026-05-20 14:19:19,139 - INFO - Processing file: sales_raw_january.xlsx
+2026-05-20 14:19:19,204 - INFO - Processing file: sales_raw_march.xlsx
+2026-05-20 14:19:19,268 - INFO - Combined dataframe created with 450 rows
+2026-05-20 14:19:20,620 - INFO - Report generated successfully!
+2026-05-20 14:26:20,662 - INFO - Starting automation process
+2026-05-20 14:26:20,663 - INFO - Found 3 Excel files
+2026-05-20 14:26:20,663 - INFO - Processing file: sales_raw_february.xlsx
+2026-05-20 14:26:20,796 - INFO - Processing file: sales_raw_january.xlsx
+2026-05-20 14:26:20,863 - INFO - Processing file: sales_raw_march.xlsx
+2026-05-20 14:26:20,940 - INFO - Combined dataframe created with 450 rows
+2026-05-20 14:26:24,713 - INFO - Report generated successfully!
+2026-05-20 14:30:44,744 - INFO - Starting automation process
+2026-05-20 14:30:44,745 - INFO - Found 3 Excel files
+2026-05-20 14:30:44,745 - INFO - Processing file: sales_raw_february.xlsx
+2026-05-20 14:30:44,797 - INFO - Processing file: sales_raw_january.xlsx
+2026-05-20 14:30:44,864 - INFO - Processing file: sales_raw_march.xlsx
+2026-05-20 14:30:44,932 - INFO - Combined dataframe created with 450 rows
+2026-05-20 14:30:49,186 - INFO - Report generated successfully!
+2026-05-20 14:33:19,690 - INFO - Starting automation process
+2026-05-20 14:33:19,691 - INFO - Found 3 Excel files
+2026-05-20 14:33:19,691 - INFO - Processing file: sales_raw_february.xlsx
+2026-05-20 14:33:19,739 - INFO - Processing file: sales_raw_january.xlsx
+2026-05-20 14:33:19,817 - INFO - Processing file: sales_raw_march.xlsx
+2026-05-20 14:33:19,887 - INFO - Combined dataframe created with 450 rows
+2026-05-20 14:33:23,835 - INFO - Report generated successfully!
+2026-05-20 14:37:00,364 - INFO - Starting automation process
+2026-05-20 14:37:00,365 - INFO - Found 3 Excel files
+2026-05-20 14:37:00,365 - INFO - Processing file: sales_raw_february.xlsx
+2026-05-20 14:37:00,418 - INFO - Processing file: sales_raw_january.xlsx
+2026-05-20 14:37:00,489 - INFO - Processing file: sales_raw_march.xlsx
+2026-05-20 14:37:00,564 - INFO - Combined dataframe created with 450 rows
+2026-05-20 14:37:04,489 - INFO - Report generated successfully!
+2026-05-20 14:38:37,437 - INFO - Starting automation process
+2026-05-20 14:38:37,438 - INFO - Found 3 Excel files
+2026-05-20 14:38:37,438 - INFO - Processing file: sales_raw_february.xlsx
+2026-05-20 14:38:37,502 - INFO - Processing file: sales_raw_january.xlsx
+2026-05-20 14:38:37,568 - INFO - Processing file: sales_raw_march.xlsx
+2026-05-20 14:38:37,639 - INFO - Combined dataframe created with 450 rows
+2026-05-20 14:38:41,606 - INFO - Report generated successfully!
+2026-05-20 14:41:14,294 - INFO - Starting automation process
+2026-05-20 14:41:14,295 - INFO - Found 3 Excel files
+2026-05-20 14:41:14,295 - INFO - Processing file: sales_raw_february.xlsx
+2026-05-20 14:41:14,356 - INFO - Processing file: sales_raw_january.xlsx
+2026-05-20 14:41:14,426 - INFO - Processing file: sales_raw_march.xlsx
+2026-05-20 14:41:14,495 - INFO - Combined dataframe created with 450 rows
+2026-05-20 14:41:18,198 - INFO - Report generated successfully!
+2026-05-20 15:03:25,979 - INFO - Starting automation process
+2026-05-20 15:03:25,980 - INFO - Found 3 Excel files
+2026-05-20 15:03:25,981 - INFO - Processing file: sales_raw_february.xlsx
+2026-05-20 15:03:26,056 - INFO - Processing file: sales_raw_january.xlsx
+2026-05-20 15:03:26,093 - INFO - Processing file: sales_raw_march.xlsx
+2026-05-20 15:03:26,131 - INFO - Combined dataframe created with 450 rows
+2026-05-20 15:03:28,328 - INFO - Report generated successfully!
+2026-05-20 15:07:41,657 - INFO - Starting automation process
+2026-05-20 15:07:41,658 - INFO - Found 3 Excel files
+2026-05-20 15:07:41,658 - INFO - Processing file: sales_raw_february.xlsx
+2026-05-20 15:07:41,730 - INFO - Processing file: sales_raw_january.xlsx
+2026-05-20 15:07:41,806 - INFO - Processing file: sales_raw_march.xlsx
+2026-05-20 15:07:41,879 - INFO - Combined dataframe created with 450 rows
+2026-05-20 15:07:45,711 - INFO - Report generated successfully!
+2026-05-20 15:16:17,479 - INFO - Starting automation process
+2026-05-20 15:16:17,480 - INFO - Found 3 Excel files
+2026-05-20 15:16:17,480 - INFO - Processing file: sales_raw_february.xlsx
+2026-05-20 15:16:17,541 - INFO - Processing file: sales_raw_january.xlsx
+2026-05-20 15:16:17,657 - INFO - Processing file: sales_raw_march.xlsx
+2026-05-20 15:16:17,719 - INFO - Combined dataframe created with 450 rows
+2026-05-20 15:16:22,285 - INFO - Report generated successfully!
